@@ -28,7 +28,7 @@ Hygge is momenteel een onderwijsproject en geen operationele meubelwinkel. Je ku
 
 ## 🎓 Achter het project
 
-Hygge is ontwikkeld door **Roel Deckers en Freek Langenberg**, studenten Ondernemerschap & Retailmanagement aan Avans Hogeschool, binnen de module AD6 – Formule- en Conceptontwikkeling.
+Hygge is ontwikkeld door **Roel Deckers en Freek Langenberg**, studenten Ondernemerschap & Retailmanagement aan Avans Hogeschool, binnen de module AD6 - Formule- en Conceptontwikkeling.
 
 Het concept is gebaseerd op marktonderzoek, doelgroeponderzoek, de Design Thinking-methode en het Platform Development Model. En waarschijnlijk iets meer koffie dan oorspronkelijk begroot.
 
