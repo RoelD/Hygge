@@ -1,0 +1,336 @@
+[
+  {
+    "id": "nord",
+    "name": "Nord",
+    "category": "Banken",
+    "kind": "3-zitsbank",
+    "size": "216 × 90 cm",
+    "material": "Geweven stof, houten frame",
+    "colors": [
+      "Zand",
+      "Olijf",
+      "Antraciet",
+      "Oker"
+    ],
+    "story": "Nord verwijst naar het noorden. De brede zitting biedt ook ruimte aan wie doorgaans de armleuning claimt."
+  },
+  {
+    "id": "lind",
+    "name": "Lind",
+    "category": "Tafels",
+    "kind": "Ronde eettafel",
+    "size": "Ø 120 cm",
+    "material": "Eikenfineer, houten onderstel",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ],
+    "story": "Lind is genoemd naar de lindeboom. De ronde vorm houdt het gesprek aan tafel open."
+  },
+  {
+    "id": "ro",
+    "name": "Ro",
+    "category": "Bedden",
+    "kind": "Tweepersoonsbed",
+    "size": "160 × 200 cm",
+    "material": "Gestoffeerd frame, lattenbodem, matras apart",
+    "colors": [
+      "Zand",
+      "Antraciet",
+      "Olijf"
+    ],
+    "story": "Ro verwijst naar rust. Een passende naam voor de plek waar je na het klussen eindelijk kunt neerploffen."
+  },
+  {
+    "id": "ek",
+    "name": "Ek",
+    "category": "Kasten",
+    "kind": "Dressoir",
+    "size": "160 × 42 cm",
+    "material": "Eikenfineer, matte afwerking",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ],
+    "story": "Ek is het Zweedse woord voor eik. De naam verwijst naar de eiken afwerking."
+  },
+  {
+    "id": "lund",
+    "name": "Lund",
+    "category": "Fauteuils",
+    "kind": "Fauteuil",
+    "size": "80 × 85 cm",
+    "material": "Geweven stof, houten frame",
+    "colors": [
+      "Zand",
+      "Olijf",
+      "Antraciet",
+      "Oker"
+    ],
+    "story": "Lund verwijst naar een klein bos. Deze lage fauteuil is bedoeld als rustige leesplek."
+  },
+  {
+    "id": "moss",
+    "name": "Moss",
+    "category": "Banken",
+    "kind": "2-zitsbank",
+    "size": "160 × 86 cm",
+    "material": "Geweven stof, houten frame",
+    "colors": [
+      "Olijf",
+      "Zand",
+      "Antraciet"
+    ],
+    "story": "Moss is geïnspireerd op mos. De olijftint en de zachte stof bepaalden de naam."
+  },
+  {
+    "id": "tryg",
+    "name": "Tryg",
+    "category": "Banken",
+    "kind": "Hoekbank met chaise longue",
+    "size": "260 × 165 cm",
+    "material": "Geweven stof, modulaire opstelling",
+    "colors": [
+      "Zand",
+      "Olijf",
+      "Antraciet"
+    ],
+    "story": "Tryg verwijst naar geborgenheid. De chaise longue geeft de bank een beschutte hoek."
+  },
+  {
+    "id": "birk",
+    "name": "Birk",
+    "category": "Tafels",
+    "kind": "Ronde salontafel",
+    "size": "Ø 80 cm",
+    "material": "Eikenfineer, ronde voet",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ],
+    "story": "Birk verwijst naar de berk. Het lichte uiterlijk van de tafel gaf de doorslag bij de naamkeuze."
+  },
+  {
+    "id": "aske",
+    "name": "Aske",
+    "category": "Tafels",
+    "kind": "Rechthoekige eettafel",
+    "size": "180 × 90 cm",
+    "material": "Houtfineer, houten onderstel",
+    "colors": [
+      "Warm eiken",
+      "Licht eiken"
+    ],
+    "story": "De naam Aske is geïnspireerd op de es. Het lange blad biedt plaats aan het eerste etentje thuis."
+  },
+  {
+    "id": "ella",
+    "name": "Ella",
+    "category": "Stoelen",
+    "kind": "Eetkamerstoel",
+    "size": "48 × 52 cm",
+    "material": "Houten frame, gestoffeerde zitting",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ],
+    "story": "Ella is een voornaam. We vonden een stoel met een eigen plek aan tafel ook een eigen naam waard."
+  },
+  {
+    "id": "vika",
+    "name": "Vika",
+    "category": "Stoelen",
+    "kind": "Gestoffeerde eetkamerstoel",
+    "size": "49 × 57 cm",
+    "material": "Geweven stof, mat metalen onderstel",
+    "colors": [
+      "Olijf",
+      "Zand",
+      "Antraciet"
+    ],
+    "story": "Vika is een gekozen modelnaam. De ronde rug en zachte zitting geven de stoel zijn karakter."
+  },
+  {
+    "id": "saga",
+    "name": "Saga",
+    "category": "Kasten",
+    "kind": "Open boekenkast",
+    "size": "90 × 35 × 180 cm",
+    "material": "Eikenfineer, open legplanken",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ],
+    "story": "Saga verwijst naar een verhaal. De kast houdt je volgende hoofdstuk binnen handbereik."
+  },
+  {
+    "id": "holm",
+    "name": "Holm",
+    "category": "Kasten",
+    "kind": "Tweedeurs kledingkast",
+    "size": "100 × 60 × 200 cm",
+    "material": "Mat gelakte panelen, metalen grepen",
+    "colors": [
+      "Zand",
+      "Antraciet"
+    ],
+    "story": "Holm verwijst naar een klein eiland. Een eigen plek voor de kleding die nu nog in verhuisdozen ligt."
+  },
+  {
+    "id": "natt",
+    "name": "Natt",
+    "category": "Kasten",
+    "kind": "Nachtkastje",
+    "size": "45 × 40 × 54 cm",
+    "material": "Eikenfineer, twee lades",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ],
+    "story": "Natt betekent nacht in het Zweeds. Hier liggen je boek en wekker voor het grijpen."
+  },
+  {
+    "id": "skrive",
+    "name": "Skrive",
+    "category": "Werkmeubels",
+    "kind": "Bureau met lade",
+    "size": "120 × 60 cm",
+    "material": "Eikenfineer, houten frame",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ],
+    "story": "Skrive verwijst naar schrijven. Ook geschikt voor het afstrepen van een veel te lange kluslijst."
+  },
+  {
+    "id": "puf",
+    "name": "Puf",
+    "category": "Poefs",
+    "kind": "Ronde poef",
+    "size": "Ø 50 cm",
+    "material": "Bouclé, vormvaste vulling",
+    "colors": [
+      "Oker",
+      "Zand",
+      "Olijf"
+    ],
+    "story": "Puf is onze korte naam voor een ronde poef. Schuif hem bij als de laatste stoel bezet is."
+  },
+  {
+    "id": "lys",
+    "name": "Lys",
+    "category": "Verlichting",
+    "kind": "Boogvloerlamp",
+    "size": "hoogte 150 cm",
+    "material": "Metalen arm en voet, stoffen kap, lichtbron apart",
+    "colors": [
+      "Zand",
+      "Antraciet"
+    ],
+    "story": "Lys betekent licht in het Deens. De gebogen arm brengt het licht boven je leesplek."
+  },
+  {
+    "id": "smal",
+    "name": "Smal",
+    "category": "Bankjes",
+    "kind": "Halbank",
+    "size": "100 × 32 × 43 cm",
+    "material": "Massief eikenhout",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ],
+    "story": "Smal dankt zijn naam aan de ondiepe zitting. Er blijft ruimte over om je schoenen aan te trekken."
+  },
+  {
+    "id": "plooi",
+    "name": "Plooi",
+    "category": "Verlichting",
+    "kind": "Tafellamp",
+    "size": "Ø 28 × 42 cm",
+    "material": "Geribbeld keramiek en linnen kap",
+    "colors": [
+      "Krijt",
+      "Zand"
+    ],
+    "story": "De verticale ribbels in de voet lijken op plooien in stof."
+  },
+  {
+    "id": "ring",
+    "name": "Ring",
+    "category": "Spiegels",
+    "kind": "Ronde spiegel",
+    "size": "Ø 65 cm",
+    "material": "Spiegelglas met houten lijst",
+    "colors": [
+      "Warm eiken",
+      "Licht eiken"
+    ],
+    "story": "Ring is genoemd naar de doorlopende cirkel van hout om het glas."
+  },
+  {
+    "id": "drie",
+    "name": "Drie",
+    "category": "Krukken",
+    "kind": "Driepootkruk",
+    "size": "Ø 32 × 45 cm",
+    "material": "Gebeitst eikenhout",
+    "colors": [
+      "Antraciet",
+      "Licht eiken"
+    ],
+    "story": "Drie poten geven deze kruk zijn naam. Een extra zitplek schuif je na het bezoek weer opzij."
+  },
+  {
+    "id": "rand",
+    "name": "Rand",
+    "category": "Wandplanken",
+    "kind": "Zwevende wandplank",
+    "size": "90 × 18 cm",
+    "material": "Essenhout, verborgen drager",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ],
+    "story": "Rand maakt een smalle plek aan de muur voor je eerste boeken of planten."
+  },
+  {
+    "id": "laag",
+    "name": "Laag",
+    "category": "Tafels",
+    "kind": "Bijzettafel met onderblad",
+    "size": "40 × 40 × 45 cm",
+    "material": "Gepoedercoat staal",
+    "colors": [
+      "Olijf",
+      "Antraciet"
+    ],
+    "story": "De twee lagen houden koffie en leesvoer elk op hun eigen niveau."
+  },
+  {
+    "id": "tak",
+    "name": "Tak",
+    "category": "Kapstokken",
+    "kind": "Staande kapstok",
+    "size": "Ø 38 × 168 cm",
+    "material": "Massief eikenhout",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ],
+    "story": "De haken vertakken zich vanuit één stam. Vandaar de naam Tak."
+  },
+  {
+    "id": "lijn",
+    "name": "Lijn",
+    "category": "Tafels",
+    "kind": "Sidetable",
+    "size": "100 × 30 × 75 cm",
+    "material": "Stalen frame met eikenfineer",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ],
+    "story": "Lijn is genoemd naar het slanke frame. Een plek voor sleutels langs de halwand."
+  }
+]

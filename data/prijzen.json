@@ -1,0 +1,43 @@
+{
+  "producten": {
+    "nord": 899,
+    "lind": 449,
+    "ro": 649,
+    "ek": 549,
+    "lund": 399,
+    "moss": 699,
+    "tryg": 1299,
+    "birk": 249,
+    "aske": 599,
+    "ella": 149,
+    "vika": 169,
+    "saga": 399,
+    "holm": 599,
+    "natt": 179,
+    "skrive": 329,
+    "puf": 119,
+    "lys": 179,
+    "smal": 219,
+    "plooi": 129,
+    "ring": 119,
+    "drie": 89,
+    "rand": 69,
+    "laag": 109,
+    "tak": 159,
+    "lijn": 219
+  },
+  "opslag": {
+    "zelf": 0,
+    "flex": 149,
+    "zeker": 99
+  },
+  "bezorging": 69,
+  "kleurtoeslagen": {
+    "nord": {
+      "Oker": 50
+    },
+    "lund": {
+      "Oker": 50
+    }
+  }
+}

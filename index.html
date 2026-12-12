@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202522">
+  <meta name="description" content="Meubels voor je eerste huis. Kies wat past, plan je eerste nacht en vergelijk opslag en leenmeubels bij vertraging.">
+  <title>Hygge · Meubels voor je eerste huis</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="winkel.css">
+  <script type="module" src="winkel.js"></script>
+</head>
+<body>
+  <a class="skip" href="#inhoud">Naar inhoud</a>
+  <header class="mast">
+    <div class="mast-inner">
+      <a class="brand" href="#/" aria-label="Hygge, naar de startpagina"><img src="assets/logo.svg" alt="Hygge"></a>
+      <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Hoofdnavigatie">
+        <a href="#/collectie">Collectie</a><a href="#/service">Opslag &amp; lenen</a><a href="#/planner">Woonplanner</a><a href="#/atelier">Woonatelier</a><a href="#/verhaal">Over Hygge</a>
+      </nav>
+      <a class="basket-link" href="#/mand"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8ZM9 9V6a3 3 0 0 1 6 0v3"/></svg>Mand <span id="count">0</span></a>
+    </div>
+  </header>
+  <main id="inhoud" tabindex="-1"><p class="wrap">De winkel wordt geladen…</p></main>
+  <noscript>Schakel JavaScript in om de collectie en de woonplanner te openen.</noscript>
+  <footer>
+    <div class="foot wrap">
+      <div><a class="brand" href="#/"><img src="assets/logo.svg" alt="Hygge"></a><p>Meubels voor je eerste huis.</p></div>
+      <div><b>Ontdekken</b><a href="#/collectie">De collectie</a><a href="#/atelier">Woonatelier</a><a href="#/verhaal">Over Hygge</a><a href="#/zuil">Digitale winkelzuil</a></div>
+      <div><b>Je verhuizing</b><a href="#/planner">Woonplanner</a><a href="#/service">Opslag en leenmeubels</a><a href="#/mand">Winkelmand</a></div>
+    </div>
+  </footer>
+  <div id="status" role="status" aria-live="polite"></div>
+</body>
+</html>
+
