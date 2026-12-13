@@ -86,7 +86,16 @@ function atelier() {
 function story() {
   return `<section class="page wrap">${brow('Over Hygge')}<h1>Een eerste huis wordt stukje voor stukje thuis.</h1><div class="split section">
   ${figure('assets/verhaal/materiaal.jpg','Materiaalstalen voor verschillende woonstijlen worden naast elkaar vergeleken.')}<div class="flow"><h2>Waarom we begonnen</h2><p>In gesprekken met starters over hun eerste woning hoorden we hoe klussen, meubels kiezen en leveringen in dezelfde weken samenkomen. Als één datum verschuift, moet je soms meerdere keuzes opnieuw maken.</p><p>Bij Hygge kies je de meubels, de afwerking en de hulp die bij jou passen. We brengen de planning en de kosten bij elkaar en bieden tijdelijke opslag en leenmeubels voor de tussenperiode.</p><p>Onze naam verwijst naar de Deense beleving van warmte, gezelligheid en geborgenheid. Voor ons kan dat al beginnen met één fijne stoel tussen de verhuisdozen.</p></div></div>
-  <div class="quote"><p class="small">Fictieve medewerkerstestimonial</p><blockquote>“Soms begint een gesprek over een bank en eindigt het bij de vloer die nog een week moet drogen. Ik vraag dan eerst wat iemand écht nodig heeft voor de eerste nacht. Is de vloer nog nat, dan vergelijken we opslag met bezorgen op een ander adres. Komt de bank te laat, dan kijken we of een leenmeubel helpt. Het mooiste moment is als iemand zelf de knoop doorhakt en zegt: ‘Zo kan ik weer verder.’”</blockquote><strong>Roel Deckers</strong><p class="small">Woonadviseur bij Hygge</p></div></section>`;
+  <div class="testimonials">
+    <figure class="quote"><p class="small">Fictieve medewerkerstestimonial</p>
+      <blockquote>“Soms begint een gesprek over een bank en eindigt het bij de vloer die nog een week moet drogen. Ik vraag dan eerst wat iemand écht nodig heeft voor de eerste nacht. Is de vloer nog nat, dan vergelijken we opslag met bezorgen op een ander adres. Komt de bank te laat, dan kijken we of een leenmeubel helpt. Het mooiste moment is als iemand zelf de knoop doorhakt en zegt: ‘Zo kan ik weer verder.’”</blockquote>
+      <figcaption><strong>Roel Deckers</strong><span class="small">Woonadviseur bij Hygge</span></figcaption>
+    </figure>
+    <figure class="quote"><p class="small">Fictieve klanttestimonial</p>
+      <blockquote>“Onze eethoek liet nog even op zich wachten, dus leenden we een tafel en stoelen van Hygge. Die eerste avond met vrienden bleven we tot ver na middernacht aan tafel zitten. Ik had nooit gedacht dat die leenstoelen zó lekker zouden zitten. Toen onze tafel kwam, hebben we de leentafel teruggegeven en twee stoelen overgenomen voor de prijs die we vooraf hadden afgesproken.”</blockquote>
+      <figcaption><strong>Freek Langenberg</strong><span class="small">Klant van Hygge</span></figcaption>
+    </figure>
+  </div></section>`;
 }
 function placement(p,color) {
   return `<section class="page wrap">${crumbs(productLink(p,color),'Terug naar '+p.name)}${brow('Bekijk in je kamer')}<h1>${esc(p.name)} op jouw plek</h1><p class="intro">Kies een kamerfoto of open je camera. Verschuif het meubel en pas de grootte aan. Controleer de echte maat met een meetlint.</p>
