@@ -32,7 +32,7 @@ function cards(products,base='product') {
 }
 function home() {
   return `<section class="hero"><div class="hero-copy"><img class="hero-merk" src="assets/logo-licht.svg" alt="Hygge">
-    <h1>Thuis op jouw tempo.</h1><p class="intro">Meubels voor je eerste huis. Kies wat past bij je ruimte en budget. Loopt de verbouwing uit, dan kun je meubels bij ons opslaan. Wacht je op je bestelling, bespreek dan een leenset.</p>
+    <h1>Thuis op <span>jouw tempo.</span></h1><p class="intro">Meubels voor je eerste huis. Kies wat past bij je ruimte en budget. Loopt de verbouwing uit, dan kun je meubels bij ons opslaan. Wacht je op je bestelling, bespreek dan een leenset.</p>
     <div class="actions">${href('collectie','Ontdek de collectie <span aria-hidden="true">→</span>')}${href('service','Opslag &amp; lenen','text-link')}</div></div>
     <div class="hero-visual"><img fetchpriority="high" src="assets/hero.jpg" alt="Twee starters vergelijken stalen tussen de verhuisdozen in hun nieuwe huis."></div></section>
     <section class="section wrap"><div class="head"><div>${brow('De collectie')}<h2>De basis voor thuis</h2></div>${href('collectie','Alle meubels bekijken →','text-link')}</div>
