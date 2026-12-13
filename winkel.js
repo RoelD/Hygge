@@ -95,7 +95,18 @@ function story() {
       <blockquote>“Onze eethoek liet nog even op zich wachten, dus leenden we een tafel en stoelen van Hygge. Die eerste avond met vrienden bleven we tot ver na middernacht aan tafel zitten. Ik had nooit gedacht dat die leenstoelen zó lekker zouden zitten. Toen onze tafel kwam, hebben we de leentafel teruggegeven en twee stoelen overgenomen voor de prijs die we vooraf hadden afgesproken.”</blockquote>
       <figcaption><strong>Freek Langenberg</strong><span class="small">Klant van Hygge</span></figcaption>
     </figure>
-  </div></section>`;
+  </div>
+  <section class="section split" aria-labelledby="studieproject">
+    <div class="flow">
+      ${brow('Achter Hygge')}
+      <h2 id="studieproject">Van collegebank naar zitbank</h2>
+      <p>Wij zijn Roel Deckers en Freek Langenberg. We ontwikkelden Hygge als studieproject voor de opleiding Ondernemerschap &amp; Retailmanagement aan Avans Hogeschool.</p>
+    </div>
+    <div class="flow">
+      <p>We spraken met zes woonstarters en bezochten negen winkels in Amsterdam. Wat ons bijbleef? Een bank kan keurig op tijd komen en tóch twee weken te vroeg zijn. Daarom combineren we bij Hygge meubels met een woonplanner, tijdelijke opslag en leenmeubels.</p>
+      <p>Je kunt de bank alvast op een foto van je woonkamer zetten. Echt bestellen kan nog niet. Voor de bezorger hoef je dus geen middag vrij te nemen.</p>
+    </div>
+  </section></section>`;
 }
 function placement(p,color) {
   return `<section class="page wrap">${crumbs(productLink(p,color),'Terug naar '+p.name)}${brow('Bekijk in je kamer')}<h1>${esc(p.name)} op jouw plek</h1><p class="intro">Kies een kamerfoto of open je camera. Verschuif het meubel en pas de grootte aan. Controleer de echte maat met een meetlint.</p>
