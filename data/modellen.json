@@ -1,0 +1,211 @@
+[
+  {
+    "id": "nord",
+    "name": "Nord",
+    "colors": [
+      "Zand",
+      "Olijf",
+      "Antraciet",
+      "Oker"
+    ]
+  },
+  {
+    "id": "lind",
+    "name": "Lind",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ]
+  },
+  {
+    "id": "ro",
+    "name": "Ro",
+    "colors": [
+      "Zand",
+      "Antraciet",
+      "Olijf"
+    ]
+  },
+  {
+    "id": "ek",
+    "name": "Ek",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ]
+  },
+  {
+    "id": "lund",
+    "name": "Lund",
+    "colors": [
+      "Zand",
+      "Olijf",
+      "Antraciet",
+      "Oker"
+    ]
+  },
+  {
+    "id": "moss",
+    "name": "Moss",
+    "colors": [
+      "Olijf",
+      "Zand",
+      "Antraciet"
+    ]
+  },
+  {
+    "id": "tryg",
+    "name": "Tryg",
+    "colors": [
+      "Zand",
+      "Olijf",
+      "Antraciet"
+    ]
+  },
+  {
+    "id": "birk",
+    "name": "Birk",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ]
+  },
+  {
+    "id": "aske",
+    "name": "Aske",
+    "colors": [
+      "Warm eiken",
+      "Licht eiken"
+    ]
+  },
+  {
+    "id": "ella",
+    "name": "Ella",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ]
+  },
+  {
+    "id": "vika",
+    "name": "Vika",
+    "colors": [
+      "Olijf",
+      "Zand",
+      "Antraciet"
+    ]
+  },
+  {
+    "id": "saga",
+    "name": "Saga",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ]
+  },
+  {
+    "id": "holm",
+    "name": "Holm",
+    "colors": [
+      "Zand",
+      "Antraciet"
+    ]
+  },
+  {
+    "id": "natt",
+    "name": "Natt",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ]
+  },
+  {
+    "id": "skrive",
+    "name": "Skrive",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ]
+  },
+  {
+    "id": "puf",
+    "name": "Puf",
+    "colors": [
+      "Oker",
+      "Zand",
+      "Olijf"
+    ]
+  },
+  {
+    "id": "lys",
+    "name": "Lys",
+    "colors": [
+      "Zand",
+      "Antraciet"
+    ]
+  },
+  {
+    "id": "smal",
+    "name": "Smal",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ]
+  },
+  {
+    "id": "plooi",
+    "name": "Plooi",
+    "colors": [
+      "Krijt",
+      "Zand"
+    ]
+  },
+  {
+    "id": "ring",
+    "name": "Ring",
+    "colors": [
+      "Warm eiken",
+      "Licht eiken"
+    ]
+  },
+  {
+    "id": "drie",
+    "name": "Drie",
+    "colors": [
+      "Antraciet",
+      "Licht eiken"
+    ]
+  },
+  {
+    "id": "rand",
+    "name": "Rand",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ]
+  },
+  {
+    "id": "laag",
+    "name": "Laag",
+    "colors": [
+      "Olijf",
+      "Antraciet"
+    ]
+  },
+  {
+    "id": "tak",
+    "name": "Tak",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ]
+  },
+  {
+    "id": "lijn",
+    "name": "Lijn",
+    "colors": [
+      "Licht eiken",
+      "Warm eiken"
+    ]
+  }
+]

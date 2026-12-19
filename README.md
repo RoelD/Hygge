@@ -1,45 +1,44 @@
-# 🏡 Hygge – Van huissleutel naar thuisgevoel
+# Hygge · Thuis op jouw tempo
 
-*Omdat je eerste huis al genoeg uitdagingen heeft. Op een tuinstoel avondeten hoort daar niet bij.*
+Een woonwinkel voor stellen tussen de sleutel en de eerste nacht. Samen meten kan trouwens net zo goed een relatietest zijn. De meetkaart bewaart daarom de centimeters.
 
-## Wat is Hygge?
+## Publiceren op GitHub Pages
 
-Hygge is een retailconcept dat zich richt op Nederlandse woonstarters tussen de 18 en 35 jaar. De naam is afkomstig uit het Deens en staat voor gezelligheid, warmte en geborgenheid. Precies het tegenovergestelde van een woning zonder vloer, met drie verhuisdozen en een bouwlamp als sfeerverlichting.
+In de website-ZIP staan index.html, de overige pagina’s en de bijbehorende mappen direct in de hoofdmap. In het volledige pakket staan dezelfde bestanden onder docs. Kies één van de twee routes.
 
-Hygge helpt starters bij het inrichten van hun eerste woning, vanaf de sleuteloverdracht tot aan de eerste overnachting.
+1. Zet alleen de inhoud van de website-ZIP in de hoofdmap van de website-repository. Of plaats dezelfde bestanden in de map docs als die map nu al de publicatiebron is.
+2. Open Settings → Pages → Build and deployment → Deploy from a branch. Kies de publicatietak en de bijbehorende map, / (root) of /docs. Sla de keuze op.
+3. Bezoek de web-URL. Open de pagina vanuit de gepubliceerde map. De site gebruikt relatieve verwijzingen en heeft geen eigen bouwstap nodig. Een dubbelklik op een lokaal HTML-bestand biedt geen betrouwbare toegang tot de prijsbestanden.
+4. Houd documenten, uitwerkingen en brondata buiten de openbare site. De vorige site gebruikt andere adressen achter het hekje. Deel na de overstap de nieuwe paginalinks.
 
-## 🛋️ Wat maakt Hygge anders?
+GitHub-documentatie bij deze werkwijze
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
-Wij willen niet alleen meubels verkopen, maar ook meedenken met de klant. Een verbouwing verloopt immers zelden volgens planning, behalve in de Excel-sheet waarin je hem hebt opgesteld.
+## Prijzen aanpassen
 
-Ons concept bestaat uit:
+Open data/prijzen.json. Alle tarieven staan in euro’s. Bewerk alleen de getallen. Laat de namen, aanhalingstekens, komma’s en accolades intact. Gebruik voor centen een punt. Een bedrag van € 149,50 schrijf je als 149.50. Vermijd een afsluitende komma bij de laatste regel van iedere groep.
 
-- **Kwalitatieve meubels:** toegankelijk geprijsd, met kwaliteit boven kwantiteit.
-- **Planning en advies:** ondersteuning bij het afstemmen van de inrichting op de verbouwing.
-- **Tijdelijke leenmeubels:** wanneer de levering van bij Hygge bestelde meubels vertraging oploopt.
-- **Tijdelijke opslag:** wanneer jouw meubels eerder klaar zijn dan jouw woning.
-- **Flexibele servicepakketten:** omdat niet iedereen dezelfde mate van ondersteuning nodig heeft.
+| Onderdeel | Betekenis |
+| --- | --- |
+| producten | De prijs per model. De sleutel is de naam in kleine letters. |
+| kleurtoeslagen | Meerprijs boven op de basisprijs per uitvoering. |
+| opslag | zelf voor eigen opslag, flex bij gebruik en zeker vooraf. |
+| bezorging | Eén bedrag per bezorgde bestelling. |
+| leen.keuze | Bedrag voor de hele gekozen leenaanvraag gedurende veertien dagen. |
+| leen.overname | Overnamebedrag per afzonderlijk leenmeubel. |
 
-## 💻 Over deze repository
+Na opslaan en het publiceren van de wijziging leest de site het bestand opnieuw in. Controleer de collectie, de productpagina en de mand. De twee voorbeeldopstellingen, de planner en de overnameprijs worden afgeleid van dezelfde bedragen. De uitleg van de voorwaarden staat in de HTML. Als de termijn, het gratis afhalen of een andere voorwaarde verandert, pas dan ook de tekst aan. De Word-documenten en beelden zijn momentopnamen.
 
-Deze repository bevat het websiteprototype van Hygge. De website is ontwikkeld om het retailconcept digitaal tot leven te brengen en geschikt te maken voor conceptvalidatie.
+## Presenteren
 
-Hygge is momenteel een onderwijsproject en geen operationele meubelwinkel. Je kunt dus helaas nog geen bank bestellen. Hoe comfortabel die er ook uitziet.
+- Begin bij index.html. Kies Meetkaart via de eerste hulpvraag of de voettekst. Probeer 340 bij 300 cm en € 1.000. Voeg de tafel met twee stoelen toe.
+- Vergelijk in de mand de kosten bij Flex en Zeker en open de planner. Kies een datum van uitstel na de eerste nacht.
+- Via Woonatelier bereik je het winkelscherm. Op een gedeeld toestel kun je na afloop via Gegevens en demo alles lokaal wissen.
+- Klik bij een product op Pas in je kamer. Zonder camera is de voorbeeldkamer of een eigen foto bruikbaar. De foto blijft in de basiskleur. De grootte is handmatig en indicatief.
+- Tips & socials bevat de lokale video’s zonder geluid en de losse beelden. Een netwerkverbinding met sociale platforms is overbodig.
 
-## 🎓 Achter het project
+## Opbouw
 
-Hygge is ontwikkeld door **Roel Deckers en Freek Langenberg**, studenten Ondernemerschap & Retailmanagement aan Avans Hogeschool, binnen de module AD6 - Formule- en Conceptontwikkeling.
+De 36 HTML-pagina’s bevatten de vaste inhoud. Bootstrap 5.3.8 en Manrope staan lokaal. De opmaak staat in css/hygge.css. De scripts zijn per interactie gescheiden. data/modellen.json bevat productnamen en uitvoeringen voor de mand. De licenties staan bij de bestanden onder vendor en assets/fonts.
 
-Het concept is gebaseerd op marktonderzoek, doelgroeponderzoek, de Design Thinking-methode en het Platform Development Model. En waarschijnlijk iets meer koffie dan oorspronkelijk begroot.
-
-## 🐛 Bugs en feedback
-
-Een foutje gevonden? Feedback is welkom via GitHub Issues.
-
-In tegenstelling tot een draagmuur kunnen we de website gelukkig relatief eenvoudig aanpassen.
-
----
-
-**Hygge – Minder verhuisstress, meer thuisgevoel.**
-
-*Made with research, coffee & a touch of Scandinavian cosiness.*
+De bezoekuren, levervoorwaarden en het vestigingsgebied zijn ontwerpkeuzes. Het atelier is nog niet geopend. Er zijn geen voorraadkoppeling, online betaling of echte reserveringen. Er worden geen aanvragen verstuurd. De camera is afhankelijk van toestel en toestemming. De gegevens van een woonplan gaan niet automatisch mee naar een ander apparaat.

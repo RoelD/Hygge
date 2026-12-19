@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mand · Hygge</title><link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="vendor/bootstrap.min.css"><link rel="stylesheet" href="css/hygge.css">
+<script defer src="js/basis.js"></script><script defer src="js/mand.js"></script></head>
+<body><a class="visually-hidden-focusable" href="#inhoud">Naar inhoud</a>
+<header><div class="container top">
+<a href="index.html"><img width="153" src="assets/logo-licht.svg" alt="Hygge, start"></a>
+<nav aria-label="Hoofdmenu" id="links"><a href="collectie.html" >Collectie</a>
+<a href="planner.html" >Woonplanner</a>
+<a href="atelier.html" >Woonatelier</a>
+<a href="service.html" >Lenen & opslag</a>
+<a href="tips.html" >Tips & socials</a>
+<a href="over.html" >Over Hygge</a></nav>
+<a href="mand.html" class="bag">Mand <b id="aantal">0</b></a>
+<button id="menu" class="d-xl-none" aria-expanded="false" aria-controls="links">Menu</button>
+</div></header>
+<noscript>Schakel JavaScript in voor actuele prijzen, de planner en je mand.</noscript>
+<p id="fout" role="alert" hidden></p>
+<main id="inhoud"><section class="container space "><small class="eye">Jullie keuzes</small><h1>In je mand</h1><p class="lead">Je kiest zelf of je hulp wilt bij opslag of tijdelijk lenen.</p><div class="row g-4"><div class="col-12 col-md-6"><div id="regels"></div><a class="plain" href="collectie.html">Verder kijken <span aria-hidden="true">↗</span></a><article><h3>Ontvangst</h3><label><input type="checkbox" data-key="afhalen" id="afhalen"> Gratis afhalen in het atelier</label><p>Bezorgen in de gemeente Amsterdam · <span class="eur" data-price="bezorging">…</span></p><fieldset id="opties"><legend>Opslag bij bezorging</legend><label class="opt"><input type="radio" name="pakket" data-key="pakket" value="zelf"> Zelf regelen · <span class="eur" data-price="opslag.zelf">…</span><small>Je bewaart de meubels zelf vanaf het afgesproken moment.</small></label><label class="opt"><input type="radio" name="pakket" data-key="pakket" value="flex"> Flex opslag · <span class="eur" data-price="opslag.flex">…</span><small>Betaal alleen als je de opslag gebruikt.</small></label><label class="opt"><input type="radio" name="pakket" data-key="pakket" value="zeker"> Zeker plannen · <span class="eur" data-price="opslag.zeker">…</span><small>Betaal vooraf, ook als je de opslag uiteindelijk niet gebruikt.</small></label><label id="flexkeus"><input id="gebruik" data-key="gebruik" type="checkbox"> Ik gebruik Flex opslag</label></fieldset><p>Flex en Zeker omvatten maximaal vier weken opslag en één uitgestelde levering. <a href="service.html">Alle voorwaarden</a></p></article></div><div class="col-12 col-md-6"><article><h3>Tijdelijk lenen</h3><select id="leen" data-key="leen" aria-label="Lenen"><option value="">Geen leenmeubels</option><option value="keuze">Nog aan het kiezen · 14 dagen</option><option value="laat">Hygge levert te laat</option></select><div id="leenblok"><label>Lind · aantal<input type="number" data-key="leen0" id="leen0" min="0" max="10"></label><label>Vika · aantal<input type="number" data-key="leen1" id="leen1" min="0" max="10"></label><label>Lund · aantal<input type="number" data-key="leen2" id="leen2" min="0" max="10"></label><p id="overname"></p></div><p>Bij twijfel <span class="eur" data-price="leen.keuze">…</span> per aanvraag, zelf halen en brengen. Bij vertraging door Hygge gratis tot levering, inclusief vervoer. Zolang de voorraad strekt. Geen borg.</p></article>
+<article class="sun mt-3"><h2>Overzicht</h2><div id="regelsSom"></div><b id="eind" class="big"></b><p id="melding" role="status"></p><a class="plain" href="planner.html">Controleer je budget <span aria-hidden="true">↗</span></a><details id="afronden"><summary class="ink">Demo afronden</summary><form id="aanvraag"><label>Gewenste ontvangstdatum<input id="ontvang" required type="date"></label><label class="my-3"><input type="checkbox" required> Ik begrijp dat dit een fictieve aanvraag is.</label><button class="go" id="demo">Bevestig de demo</button></form></details><small>Demo · Je bestelt en betaalt niets.</small></article></div></div></section></main>
+<footer><div class="container"><div class="row gy-4"><div class="col-md-5"><img width="150" src="assets/wit.svg" alt="Hygge"><p>Thuis op jouw tempo.</p></div><div class="col-md-3"><a href="meten.html">Meetkaart</a><a href="tips.html">Tips & socials</a><a href="over.html">Over Hygge</a></div><div class="col-md-4"><a href="atelier.html">Ons plan voor Amsterdam</a><a href="service.html">Bezorgen, lenen en bewaren</a><a href="gegevens.html">Gegevens en demo</a></div></div></div></footer>
+</body></html>

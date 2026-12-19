@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ek · Dressoir · Hygge</title><link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="vendor/bootstrap.min.css"><link rel="stylesheet" href="css/hygge.css">
+<script defer src="js/basis.js"></script><script defer src="js/product.js"></script></head>
+<body><a class="visually-hidden-focusable" href="#inhoud">Naar inhoud</a>
+<header><div class="container top">
+<a href="index.html"><img width="153" src="assets/logo-licht.svg" alt="Hygge, start"></a>
+<nav aria-label="Hoofdmenu" id="links"><a href="collectie.html" aria-current="page">Collectie</a>
+<a href="planner.html" >Woonplanner</a>
+<a href="atelier.html" >Woonatelier</a>
+<a href="service.html" >Lenen & opslag</a>
+<a href="tips.html" >Tips & socials</a>
+<a href="over.html" >Over Hygge</a></nav>
+<a href="mand.html" class="bag">Mand <b id="aantal">0</b></a>
+<button id="menu" class="d-xl-none" aria-expanded="false" aria-controls="links">Menu</button>
+</div></header>
+<noscript>Schakel JavaScript in voor actuele prijzen, de planner en je mand.</noscript>
+<p id="fout" role="alert" hidden></p>
+<main id="inhoud"><section class="container space "><div class="row g-4"><div class="col-12 col-md-6"><a href="collectie.html">← Collectie</a><img class="model" src="assets/producten/ek.jpg" alt="Dressoir in Licht eiken"><small>Beeld in licht eiken. De kleurstalen zijn indicatief.</small></div><div class="col-12 col-md-6"><small class="eye">Ook in het atelier</small><h1>Ek</h1><h3>Dressoir · 160 × 42 cm</h3><p>Eikenfineer, matte afwerking</p><p>Ek is het Zweedse woord voor eik. De naam verwijst naar de eiken afwerking.</p>
+<form id="product" data-id="ek"><fieldset><legend>Kies je afwerking</legend><label class="sw"><input type="radio" name="kleur" value="Licht eiken" checked><i style="background:#e0c397"></i>Licht eiken <small data-extra="Licht eiken"></small></label><label class="sw"><input type="radio" name="kleur" value="Warm eiken" ><i style="background:#b17f50"></i>Warm eiken <small data-extra="Warm eiken"></small></label></fieldset>
+<div class="bar"><label>Aantal <input type="number" id="qty" value="1" min="1" max="20" required></label><strong class="big" id="som">…</strong></div>
+<button class="go">In je mand</button> <a class="plain" href="#passen">Pas in je kamer ↓</a></form>
+<button class="link" id="delen">Deel deze uitvoering</button><input id="url" aria-label="Deellink" readonly hidden><p><a href="service.html">Bezorging <span class="eur" data-price="bezorging">…</span> · bekijk opslag</a></p></div></div></section><section class="container space butter"><div class="row g-4"><div class="col-12 col-md-6"><div id="beeld"><video autoplay muted playsinline hidden></video><img id="foto" src="assets/verhaal/voorbeeldkamer.jpg" alt="Voorbeeldkamer"><img id="object" src="assets/plaatsing/ek.png" alt="Vrijstaand meubel"></div></div><div class="col-12 col-md-6"><div id="passen"><small class="eye">AR met foto of camera</small><h2>Hoe staat Ek bij jou?</h2><p>Versleep het meubel en stel de grootte zelf in. Je ziet een plat voorbeeld in de basiskleur. Meet de ruimte altijd na.</p><label>Eigen kamerfoto<input id="file" type="file" accept="image/*"></label><button class="plain" id="cam">Camera aan</button><p id="cameraNote" role="status"></p><label class="d-block">Grootte<input type="range" min="12" max="100" value="54" id="r0"></label><label class="d-block">Links of rechts<input type="range" min="0" max="100" value="50" id="r1"></label><label class="d-block">Hoog of laag<input type="range" min="0" max="100" value="62" id="r2"></label><a class="plain" href="meten.html">Vul de meetkaart in <span aria-hidden="true">↗</span></a></div></div></div></section></main>
+<footer><div class="container"><div class="row gy-4"><div class="col-md-5"><img width="150" src="assets/wit.svg" alt="Hygge"><p>Thuis op jouw tempo.</p></div><div class="col-md-3"><a href="meten.html">Meetkaart</a><a href="tips.html">Tips & socials</a><a href="over.html">Over Hygge</a></div><div class="col-md-4"><a href="atelier.html">Ons plan voor Amsterdam</a><a href="service.html">Bezorgen, lenen en bewaren</a><a href="gegevens.html">Gegevens en demo</a></div></div></div></footer>
+</body></html>

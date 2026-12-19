@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meetkaart · Hygge</title><link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="vendor/bootstrap.min.css"><link rel="stylesheet" href="css/hygge.css">
+<script defer src="js/basis.js"></script><script defer src="js/meten.js"></script></head>
+<body><a class="visually-hidden-focusable" href="#inhoud">Naar inhoud</a>
+<header><div class="container top">
+<a href="index.html"><img width="153" src="assets/logo-licht.svg" alt="Hygge, start"></a>
+<nav aria-label="Hoofdmenu" id="links"><a href="collectie.html" >Collectie</a>
+<a href="planner.html" >Woonplanner</a>
+<a href="atelier.html" >Woonatelier</a>
+<a href="service.html" >Lenen & opslag</a>
+<a href="tips.html" >Tips & socials</a>
+<a href="over.html" >Over Hygge</a></nav>
+<a href="mand.html" class="bag">Mand <b id="aantal">0</b></a>
+<button id="menu" class="d-xl-none" aria-expanded="false" aria-controls="links">Menu</button>
+</div></header>
+<noscript>Schakel JavaScript in voor actuele prijzen, de planner en je mand.</noscript>
+<p id="fout" role="alert" hidden></p>
+<main id="inhoud"><section class="container space "><div class="row g-4"><div class="col-12 col-md-6"><div><small class="eye">Samen opmeten</small><h1>Past het ook door de deur?</h1><p class="lead">Meet de vrije breedte en hoogte langs de hele route. Denk aan de draai op de trap. Vraag vóór je bestelt ook de maten van de verpakking op.</p></div><img class="wide" src="assets/verhaal/deur.jpg" alt="De vrije doorgang meten"></div><div class="col-12 col-md-6"><article><h2>Jullie meetkaart</h2><div class="fields"><label>Kamerbreedte (cm)<input type="number" data-key="maat0" id="maat0" min="1" max="9999"></label><label>Kamerdiepte (cm)<input type="number" data-key="maat1" id="maat1" min="1" max="9999"></label><label>Smalste deur (cm)<input type="number" data-key="maat2" id="maat2" min="1" max="9999"></label><label>Laagste doorgang (cm)<input type="number" data-key="maat3" id="maat3" min="1" max="9999"></label><label>Liftbreedte (cm)<input type="number" data-key="maat4" id="maat4" min="1" max="9999"></label><label>Liftdiepte (cm)<input type="number" data-key="maat5" id="maat5" min="1" max="9999"></label></div><label>Trap, bocht of andere bijzonderheid<input type="text" data-key="trap" id="trap" maxlength="140"></label><button class="go mt-3" id="deelkaart">Deel je maten</button><textarea id="kaart" aria-label="Meetkaart om te delen" hidden readonly></textarea><p class="hint">Je gegevens blijven in deze browser. <a href="gegevens.html">Beheer je gegevens</a></p></article></div></div></section><section class="container space butter"><div class="row g-4"><div class="col-12 col-md-6"><img class="wide" src="assets/verhaal/proefplek.jpg" alt="Een eethoek op ware grootte"></div><div class="col-12 col-md-6"><h2>Twee of vier stoelen?</h2><p>Plak een cirkel van 120 cm op de vloer. Zet er aan twee kanten een stoel van 57 cm diep tegenaan. Schuif de stoel naar achteren en laat iemand erlangs lopen. Probeer het nog eens met vier.</p><p id="ruimte"></p></div></div></section><section class="container space "><h2>Jullie eethoek op schaal</h2><p>De plattegronden gebruiken de kamermaten van je meetkaart. Zet beide combinaties naast je meubelbudget, exclusief bezorging en opslag.</p><label>Budget eethoek (€)<input type="number" data-key="ruimtegeld" id="ruimtegeld" min="0"></label><div id="schemas" class="row g-3 mt-2"></div><button class="plain" id="print">Print je vergelijking</button></section></main>
+<footer><div class="container"><div class="row gy-4"><div class="col-md-5"><img width="150" src="assets/wit.svg" alt="Hygge"><p>Thuis op jouw tempo.</p></div><div class="col-md-3"><a href="meten.html">Meetkaart</a><a href="tips.html">Tips & socials</a><a href="over.html">Over Hygge</a></div><div class="col-md-4"><a href="atelier.html">Ons plan voor Amsterdam</a><a href="service.html">Bezorgen, lenen en bewaren</a><a href="gegevens.html">Gegevens en demo</a></div></div></div></footer>
+</body></html>
